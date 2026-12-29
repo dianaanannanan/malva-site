@@ -889,7 +889,7 @@ document.addEventListener('click',function(e){
  if(t.closest('[data-close]')){closeDr();closeSearch(true);lock(false)}
 });
 $('#sq').addEventListener('input',drawSearch);
-window.MALVA_SHEET_URL='';
+window.MALVA_SHEET_URL='https://script.google.com/macros/s/AKfycbwK_7O76APzZBP0WFqbwheux58Dmppr5gr-M5J58JJDP3_O-c9-sPkxaJ_gk55HLByjgQ/exec';
 window.sendLead=function(em,src,hp){if(hp)return;try{if(window.gtag)gtag('event','generate_lead',{method:src});if(window.fbq)fbq('track','Lead')}catch(x){}var u=window.MALVA_SHEET_URL;if(!u)return;try{fetch(u,{method:'POST',mode:'no-cors',body:new URLSearchParams({email:em,source:src,page:location.href})}).catch(function(){})}catch(x){}};
 $('#nlform').addEventListener('submit',function(e){e.preventDefault();window.sendLead($('#nlemail').value,'footer',this.elements.website.value);$('#nlmsg').textContent='Дякуємо! Промокод на −10% прийде на вашу пошту.';this.reset()});
 window.addEventListener('hashchange',route);
